@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>我的工作台</title>
+<link rel="icon" href="icon.ico">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app" class="app-shell">
+
+  <aside class="side">
+    <div class="side-brand">
+      <div class="logo">台</div>
+      <div class="side-brand-text">
+        <h1>我的工作台</h1>
+        <div class="sub" id="topbar-sub">加载中…</div>
+      </div>
+    </div>
+
+    <nav class="side-nav" id="tabs" aria-label="主导航"></nav>
+
+    <div class="side-foot">
+      <div class="pinned-quote" id="pinned-quote" title="置顶语录 · 在「设置 → 语录」里更换"></div>
+      <div class="side-actions">
+        <button class="btn ghost small" id="btn-theme" title="切换浅色 / 深色">☾</button>
+        <button class="btn ghost small" id="btn-quick" title="快速添加任务（N）">＋ 任务</button>
+      </div>
+      <div class="save-state" id="save-state"></div>
+    </div>
+  </aside>
+
+  <main id="view" class="view-main"></main>
+</div>
+<div id="overlay-root"></div>
+<div id="toast-root"></div>
+
+<script src="app-config.js"></script>
+<script src="js/util.js"></script>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/integrations.js"></script>
+<script src="js/views/today.js"></script>
+<script src="js/views/week.js"></script>
+<script src="js/views/month.js"></script>
+<script src="js/views/long.js"></script>
+<script src="js/views/tasks.js"></script>
+<script src="js/views/stats.js"></script>
+<script src="js/host.js"></script>
+<script src="js/views/settings.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1314 @@
+{
+  "version": 7,
+  "settings": {
+    "weekBudgetHours": 40,
+    "focusHoursPerDay": 3.5,
+    "theme": "light",
+    "timezone": "auto",
+    "pinnedQuote": 0,
+    "boardHeight": 340,
+    "pet": {
+      "show": true,
+      "x": null,
+      "y": null,
+      "locked": false,
+      "customText": "",
+      "lines": {}
+    },
+    "domains": [
+      {
+        "id": "de",
+        "name": "德语",
+        "color": "#a08a63",
+        "soft": "#f5efe4"
+      },
+      {
+        "id": "ai",
+        "name": "AI 学习",
+        "color": "#6e8db8",
+        "soft": "#eaf0f7"
+      },
+      {
+        "id": "study",
+        "name": "学业 / 论文",
+        "color": "#8a7bae",
+        "soft": "#efecf6"
+      },
+      {
+        "id": "code",
+        "name": "编程",
+        "color": "#6e9a8d",
+        "soft": "#e8f2ee"
+      },
+      {
+        "id": "dev",
+        "name": "发展（人文/美术/音乐）",
+        "color": "#b0859a",
+        "soft": "#f6ecf0"
+      },
+      {
+        "id": "career",
+        "name": "求职 / 实习",
+        "color": "#7e96b4",
+        "soft": "#ebf0f6"
+      },
+      {
+        "id": "chore",
+        "name": "杂务 / 生活",
+        "color": "#8a918c",
+        "soft": "#eff1ef"
+      }
+    ]
+  },
+  "quotes": [
+    "我们通过做正义的事，成为正义的人；通过做节制的事，成为节制的人；通过做勇敢的事，成为勇敢的人。 —— 亚里士多德《尼各马可伦理学》",
+    "像训练肌肉一样学习，注重过程完美，而不追求大重量。享受工作完以后大脑力竭的感觉。",
+    "睡眠会给你更清醒的头脑，更充沛的精力，更好的身体恢复，更好的皮肤，更多的清醒与活动时间，减少病痛和疲倦的折磨。",
+    "留恋夜晚是对明天恐惧。而我要勇敢。",
+    "不吃零食，零食不是必需品。肚子饿过一会就好了。"
+  ],
+  "habits": [
+    {
+      "id": "h1",
+      "name": "9:00 前起床",
+      "order": 0,
+      "note": ""
+    },
+    {
+      "id": "h2",
+      "name": "去健身房",
+      "order": 1,
+      "note": ""
+    },
+    {
+      "id": "h3",
+      "name": "适当饮食，不吃点心",
+      "order": 2,
+      "note": ""
+    },
+    {
+      "id": "h4",
+      "name": "学语言（单词 / 多邻国）",
+      "order": 3,
+      "note": ""
+    },
+    {
+      "id": "h5",
+      "name": "工作时不玩手机 / 其他设备",
+      "order": 4,
+      "note": ""
+    },
+    {
+      "id": "h6",
+      "name": "23:50 上床，00:10 关手机",
+      "order": 5,
+      "note": ""
+    }
+  ],
+  "stages": [
+    {
+      "id": "s-de-a1",
+      "domainId": "de",
+      "title": "德语 A1",
+      "start": "2026-11",
+      "end": "2027-01",
+      "goal": "达成 A1（每周 8h），期末考结束后报名考试、拿到证书",
+      "output": "A1 证书",
+      "notDo": "不追求一次到位，先保出勤和作业"
+    },
+    {
+      "id": "s-de-a2",
+      "domainId": "de",
+      "title": "德语 A2",
+      "start": "2027-02",
+      "end": "2027-03",
+      "goal": "达成 A2（每天 3h）",
+      "output": "",
+      "notDo": ""
+    },
+    {
+      "id": "s-de-b1",
+      "domainId": "de",
+      "title": "德语 A2.2 → B1.1",
+      "start": "2027-04",
+      "end": "2027-06",
+      "goal": "A2.2 → B1.1（必须达成）",
+      "output": "",
+      "notDo": ""
+    },
+    {
+      "id": "s-de-b1x",
+      "domainId": "de",
+      "title": "德语 B1 强化 + 考证",
+      "start": "2027-07",
+      "end": "2027-09",
+      "goal": "B1 强化并考取证书",
+      "output": "B1 证书",
+      "notDo": ""
+    },
+    {
+      "id": "s-de-b2",
+      "domainId": "de",
+      "title": "工作德语 B2.1",
+      "start": "2027-10",
+      "end": "2028-02",
+      "goal": "在实习中达成 B2.1（工作德语）",
+      "output": "",
+      "notDo": ""
+    },
+    {
+      "id": "s-ai-s1",
+      "domainId": "ai",
+      "title": "AI S1 · 启蒙",
+      "start": "2026-11",
+      "end": "2027-02",
+      "goal": "把「AI / ML / 大模型」变成一张能画出来的地图（2h/周 × 10 周）",
+      "output": "6 篇实验笔记 + concept-map",
+      "notDo": "不学反向传播推导、不看论文、不装框架、不碰 LangChain"
+    },
+    {
+      "id": "s-ai-course",
+      "domainId": "ai",
+      "title": "AI 基础与应用（课程）",
+      "start": "2026-11",
+      "end": "2027-02",
+      "goal": "课程 L1–L5 跟完，Tutorial 和术语整理完，期中/期末不崩",
+      "output": "",
+      "notDo": ""
+    },
+    {
+      "id": "s-jr-course",
+      "domainId": "study",
+      "title": "经验金融（课程）",
+      "start": "2026-11",
+      "end": "2027-01",
+      "goal": "L4 / Ex4 收尾，考试通过",
+      "output": "",
+      "notDo": ""
+    },
+    {
+      "id": "s-ai-eval",
+      "domainId": "ai",
+      "title": "AI · 寒假评估",
+      "start": "2027-02",
+      "end": "2027-03",
+      "goal": "手算混淆矩阵 / P-R-F1 / Wilson 区间，搭 eval.py（4h/周 × 5 周）",
+      "output": "一行可解释的评估数字",
+      "notDo": "不学假设检验全谱系、不装 RAGAS"
+    },
+    {
+      "id": "s-ai-s2",
+      "domainId": "ai",
+      "title": "AI S2 · 做系统",
+      "start": "2027-04",
+      "end": "2027-07",
+      "goal": "拿别人的问题做出能当场演示、能报数字的系统",
+      "output": "RAG Demo + 100 条 golden set + Streamlit",
+      "notDo": "不上向量数据库、不做多智能体、不微调"
+    },
+    {
+      "id": "s-ai-s3",
+      "domainId": "ai",
+      "title": "AI S3 · 治理",
+      "start": "2027-10",
+      "end": "2028-03",
+      "goal": "把技术判断力装进治理框架：AI Act 风险分级、GDPR、Betriebsrat",
+      "output": "风险分级决策树 + 12 问供应商问卷",
+      "notDo": ""
+    },
+    {
+      "id": "s-ai-s4",
+      "domainId": "ai",
+      "title": "AI S4 · 论文",
+      "start": "2028-04",
+      "end": "2028-09",
+      "goal": "论文从「我做了个系统」升级为「我证明它在什么条件下有效」",
+      "output": "",
+      "notDo": ""
+    },
+    {
+      "id": "s-study-1",
+      "domainId": "study",
+      "title": "学期与选课",
+      "start": "2026-11",
+      "end": "2027-06",
+      "goal": "了解 gap 学期 / project study 政策，选要交代码的课",
+      "output": "",
+      "notDo": ""
+    },
+    {
+      "id": "s-job-1",
+      "domainId": "career",
+      "title": "改简历 + 投实习",
+      "start": "2027-02",
+      "end": "2027-06",
+      "goal": "6 月起改简历，投 10 月入职的实习",
+      "output": "",
+      "notDo": ""
+    },
+    {
+      "id": "s-code-1",
+      "domainId": "code",
+      "title": "Python 复习 + Pandas",
+      "start": "2026-11",
+      "end": "2027-03",
+      "goal": "Py 复习到「能函数化」，Pandas 能独立清洗",
+      "output": "",
+      "notDo": "不上 Kaggle 竞赛"
+    },
+    {
+      "id": "s-dev-1",
+      "domainId": "dev",
+      "title": "人文 / 美术 / 音乐并行",
+      "start": "2026-11",
+      "end": "2027-06",
+      "goal": "文学理论、Glenn Vilppu 人体、乐理课各推进一段",
+      "output": "",
+      "notDo": ""
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-jr",
+      "lineId": "study",
+      "name": "经验金融",
+      "order": 0
+    },
+    {
+      "id": "cat-drl",
+      "lineId": "study",
+      "name": "深度强化学习",
+      "order": 1
+    },
+    {
+      "id": "cat-dig",
+      "lineId": "study",
+      "name": "数字化职场转型",
+      "order": 2
+    },
+    {
+      "id": "cat-biz",
+      "lineId": "study",
+      "name": "数字商业模型",
+      "order": 3
+    },
+    {
+      "id": "cat-aibase",
+      "lineId": "study",
+      "name": "AI 基础与应用",
+      "order": 4
+    },
+    {
+      "id": "cat-paper",
+      "lineId": "study",
+      "name": "论文",
+      "order": 5
+    },
+    {
+      "id": "cat-intern",
+      "lineId": "study",
+      "name": "实习事项",
+      "order": 6
+    },
+    {
+      "id": "cat-pre",
+      "lineId": "study",
+      "name": "Python / 预科课",
+      "order": 7
+    },
+    {
+      "id": "cat-de-vocab",
+      "lineId": "de",
+      "name": "词汇",
+      "order": 0
+    },
+    {
+      "id": "cat-de-grammar",
+      "lineId": "de",
+      "name": "语法",
+      "order": 1
+    },
+    {
+      "id": "cat-de-listen",
+      "lineId": "de",
+      "name": "听力",
+      "order": 2
+    },
+    {
+      "id": "cat-de-speak",
+      "lineId": "de",
+      "name": "口语 / 跟读",
+      "order": 3
+    },
+    {
+      "id": "cat-de-read",
+      "lineId": "de",
+      "name": "阅读 / 写作",
+      "order": 4
+    },
+    {
+      "id": "cat-ai-class",
+      "lineId": "ai",
+      "name": "课程 / 阅读",
+      "order": 0
+    },
+    {
+      "id": "cat-ai-exp",
+      "lineId": "ai",
+      "name": "实验",
+      "order": 1
+    },
+    {
+      "id": "cat-ai-proj",
+      "lineId": "ai",
+      "name": "项目 / Demo",
+      "order": 2
+    },
+    {
+      "id": "cat-code-py",
+      "lineId": "code",
+      "name": "Python",
+      "order": 0
+    },
+    {
+      "id": "cat-code-data",
+      "lineId": "code",
+      "name": "Pandas / 数据",
+      "order": 1
+    },
+    {
+      "id": "cat-dev-human",
+      "lineId": "dev",
+      "name": "人文",
+      "order": 0
+    },
+    {
+      "id": "cat-dev-art",
+      "lineId": "dev",
+      "name": "美术",
+      "order": 1
+    },
+    {
+      "id": "cat-dev-music",
+      "lineId": "dev",
+      "name": "音乐",
+      "order": 2
+    },
+    {
+      "id": "cat-job-resume",
+      "lineId": "career",
+      "name": "简历",
+      "order": 0
+    },
+    {
+      "id": "cat-job-apply",
+      "lineId": "career",
+      "name": "投递 / 面试",
+      "order": 1
+    },
+    {
+      "id": "cat-chore-study",
+      "lineId": "chore",
+      "name": "留学手续",
+      "order": 0
+    },
+    {
+      "id": "cat-chore-life",
+      "lineId": "chore",
+      "name": "生活购置",
+      "order": 1
+    }
+  ],
+  "reviews": {
+    "2026-11-23": {
+      "plan": "This week:\n1) German A2 — 30 min/day, finish lessons 4–6\n2) AI S2 — first working RAG demo (20 samples)\n3) Paper revision to supervisor by Friday",
+      "good": "Six-day German streak; the AI project finally has a clean data path",
+      "stuck": "Paper slipped after Wednesday — evenings were low-energy",
+      "next": "1) Finish paper revision 2) Add 100 golden-set samples 3) German A2 lesson 7",
+      "rating": 4,
+      "updatedAt": "2026-11-28T16:46:22.338Z"
+    }
+  },
+  "timer": {
+    "mode": "countdown",
+    "minutes": 25,
+    "taskId": null,
+    "running": false,
+    "startEpoch": null,
+    "accumulatedMs": 0
+  },
+  "focusSessions": [
+    {
+      "id": "demo-focus-0",
+      "date": "2026-11-29",
+      "minutes": 25,
+      "taskId": "seed-t3",
+      "mode": "countdown",
+      "startedAt": "2026-11-28T14:46:22.338Z",
+      "endedAt": "2026-11-28T15:11:22.338Z"
+    },
+    {
+      "id": "demo-focus-1",
+      "date": "2026-11-29",
+      "minutes": 50,
+      "taskId": "seed-t1",
+      "mode": "countdown",
+      "startedAt": "2026-11-28T14:46:22.338Z",
+      "endedAt": "2026-11-28T15:36:22.338Z"
+    },
+    {
+      "id": "demo-focus-2",
+      "date": "2026-11-28",
+      "minutes": 30,
+      "taskId": "seed-t17",
+      "mode": "countdown",
+      "startedAt": "2026-11-27T14:46:22.338Z",
+      "endedAt": "2026-11-27T15:16:22.338Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "seed-t1",
+      "note": "",
+      "status": "doing",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "经验金融 L4 - 学完",
+      "domainId": "study",
+      "categoryId": "cat-jr",
+      "stageId": "s-jr-course",
+      "energy": 4,
+      "minutes": 30,
+      "block": "morning",
+      "quadrant": "q1",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "seed-t2",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "经验金融 Ex4 - 做完",
+      "domainId": "study",
+      "categoryId": "cat-jr",
+      "stageId": "s-jr-course",
+      "energy": 4,
+      "minutes": 30,
+      "block": "morning",
+      "quadrant": "q1",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "seed-t3",
+      "note": "Finished the deck and reviewed 20 missed words",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-28T16:46:22.338Z",
+      "title": "背单词，到点下班",
+      "domainId": "de",
+      "categoryId": "cat-de-vocab",
+      "stageId": "s-de-a1",
+      "energy": 3,
+      "minutes": 60,
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-29",
+      "actualMinutes": 55
+    },
+    {
+      "id": "seed-t4",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "课上开会讨论 AI 小组项目",
+      "domainId": "ai",
+      "categoryId": "cat-ai-proj",
+      "stageId": "s-ai-course",
+      "energy": 3,
+      "minutes": 60,
+      "block": "noon",
+      "quadrant": "q1",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "seed-t5",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "把论文整理好发给老师",
+      "domainId": "study",
+      "categoryId": "cat-paper",
+      "energy": 4,
+      "minutes": 60,
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "seed-t6",
+      "note": "Two listening passes + one shadowing pass",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-28T16:46:22.338Z",
+      "title": "德语精听 15 分钟",
+      "domainId": "de",
+      "categoryId": "cat-de-listen",
+      "stageId": "s-de-a1",
+      "energy": 2,
+      "minutes": 15,
+      "block": "evening",
+      "quadrant": "q3",
+      "date": "2026-11-29",
+      "actualMinutes": 18
+    },
+    {
+      "id": "seed-t7",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "复习 L1 PPT",
+      "domainId": "ai",
+      "categoryId": "cat-ai-class",
+      "stageId": "s-ai-course",
+      "energy": 3,
+      "minutes": 40,
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "seed-t8",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "写论文修改方案",
+      "domainId": "study",
+      "categoryId": "cat-paper",
+      "energy": 4,
+      "minutes": 70,
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "seed-t9",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "学 Pandas：能独立清洗",
+      "domainId": "code",
+      "categoryId": "cat-code-data",
+      "stageId": "s-code-1",
+      "energy": 4,
+      "minutes": 90,
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "seed-t10",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "AI 实验⑤：JSON 输出 20 次统计失败率",
+      "domainId": "ai",
+      "categoryId": "cat-ai-exp",
+      "stageId": "s-ai-course",
+      "energy": 4,
+      "minutes": 60,
+      "block": "evening",
+      "quadrant": "q3",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "seed-t11",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "整理正则表达式语法",
+      "domainId": "code",
+      "categoryId": "cat-code-py",
+      "stageId": "s-code-1",
+      "energy": 3,
+      "minutes": 40,
+      "block": "morning",
+      "quadrant": "q4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "seed-t12",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "预约居留许可（拍照要在 DM 拍？）",
+      "domainId": "chore",
+      "categoryId": "cat-chore-study",
+      "energy": 3,
+      "minutes": 15,
+      "block": "any",
+      "quadrant": "q2"
+    },
+    {
+      "id": "seed-t13",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "比较新旧文献综述，检查新增文献",
+      "domainId": "study",
+      "categoryId": "cat-paper",
+      "energy": 3,
+      "minutes": 45,
+      "block": "any",
+      "quadrant": "q3"
+    },
+    {
+      "id": "seed-t14",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "填好领英",
+      "domainId": "career",
+      "categoryId": "cat-job-resume",
+      "energy": 2,
+      "minutes": 30,
+      "block": "any",
+      "quadrant": "q3"
+    },
+    {
+      "id": "seed-t15",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "读完《像哲学家一样生活》",
+      "domainId": "dev",
+      "categoryId": "cat-dev-human",
+      "energy": 2,
+      "minutes": 45,
+      "block": "any",
+      "quadrant": "q4"
+    },
+    {
+      "id": "seed-t16",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": null,
+      "title": "整理收藏夹，一步步清空",
+      "domainId": "dev",
+      "categoryId": "cat-dev-art",
+      "energy": 1,
+      "minutes": 20,
+      "block": "any",
+      "quadrant": "q4"
+    },
+    {
+      "id": "seed-t17",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-28T20:00:00",
+      "title": "读两篇同主题参考文献",
+      "domainId": "study",
+      "categoryId": "cat-paper",
+      "energy": 3,
+      "minutes": 60,
+      "stageId": null,
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "seed-t18",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-28T20:00:00",
+      "title": "背单词 20 个",
+      "domainId": "de",
+      "categoryId": "cat-de-vocab",
+      "energy": 2,
+      "minutes": 25,
+      "stageId": "s-de-a1",
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "seed-t19",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-27T20:00:00",
+      "title": "练习 R 脚本",
+      "domainId": "study",
+      "categoryId": "cat-jr",
+      "energy": 3,
+      "minutes": 45,
+      "stageId": "s-jr-course",
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "seed-t20",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-27T20:00:00",
+      "title": "整理术语（只有术语）",
+      "domainId": "ai",
+      "categoryId": "cat-ai-class",
+      "energy": 2,
+      "minutes": 30,
+      "stageId": "s-ai-course",
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "seed-t21",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-26T20:00:00",
+      "title": "写论文 300 字",
+      "domainId": "study",
+      "categoryId": "cat-paper",
+      "energy": 4,
+      "minutes": 50,
+      "stageId": null,
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "seed-t22",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-26T20:00:00",
+      "title": "去健身房",
+      "domainId": "chore",
+      "categoryId": "cat-chore-life",
+      "energy": 2,
+      "minutes": 60,
+      "stageId": null,
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "seed-t23",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-25T20:00:00",
+      "title": "复习 Ex1",
+      "domainId": "study",
+      "categoryId": "cat-jr",
+      "energy": 3,
+      "minutes": 40,
+      "stageId": "s-jr-course",
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "seed-t24",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-25T20:00:00",
+      "title": "影子跟读 10 分钟",
+      "domainId": "de",
+      "categoryId": "cat-de-speak",
+      "energy": 2,
+      "minutes": 15,
+      "stageId": "s-de-a1",
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "seed-t25",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-24T20:00:00",
+      "title": "复习 L2 PPT",
+      "domainId": "ai",
+      "categoryId": "cat-ai-class",
+      "energy": 3,
+      "minutes": 40,
+      "stageId": "s-ai-course",
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "seed-t26",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-24T20:00:00",
+      "title": "精听德语 15 分钟",
+      "domainId": "de",
+      "categoryId": "cat-de-listen",
+      "energy": 2,
+      "minutes": 20,
+      "stageId": "s-de-a1",
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "seed-t27",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-23T20:00:00",
+      "title": "读两篇同主题参考文献",
+      "domainId": "study",
+      "categoryId": "cat-paper",
+      "energy": 3,
+      "minutes": 60,
+      "stageId": null,
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-23"
+    },
+    {
+      "id": "seed-t28",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-23T20:00:00",
+      "title": "背单词 20 个",
+      "domainId": "de",
+      "categoryId": "cat-de-vocab",
+      "energy": 2,
+      "minutes": 25,
+      "stageId": "s-de-a1",
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-23"
+    },
+    {
+      "id": "seed-t29",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-22T20:00:00",
+      "title": "练习 R 脚本",
+      "domainId": "study",
+      "categoryId": "cat-jr",
+      "energy": 3,
+      "minutes": 45,
+      "stageId": "s-jr-course",
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "seed-t30",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-22T20:00:00",
+      "title": "整理术语（只有术语）",
+      "domainId": "ai",
+      "categoryId": "cat-ai-class",
+      "energy": 2,
+      "minutes": 30,
+      "stageId": "s-ai-course",
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "seed-t31",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-21T20:00:00",
+      "title": "写论文 300 字",
+      "domainId": "study",
+      "categoryId": "cat-paper",
+      "energy": 4,
+      "minutes": 50,
+      "stageId": null,
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-21"
+    },
+    {
+      "id": "seed-t32",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-21T20:00:00",
+      "title": "去健身房",
+      "domainId": "chore",
+      "categoryId": "cat-chore-life",
+      "energy": 2,
+      "minutes": 60,
+      "stageId": null,
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-21"
+    },
+    {
+      "id": "seed-t33",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-20T20:00:00",
+      "title": "复习 Ex1",
+      "domainId": "study",
+      "categoryId": "cat-jr",
+      "energy": 3,
+      "minutes": 40,
+      "stageId": "s-jr-course",
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "seed-t34",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-20T20:00:00",
+      "title": "影子跟读 10 分钟",
+      "domainId": "de",
+      "categoryId": "cat-de-speak",
+      "energy": 2,
+      "minutes": 15,
+      "stageId": "s-de-a1",
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "seed-t35",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-19T20:00:00",
+      "title": "复习 L2 PPT",
+      "domainId": "ai",
+      "categoryId": "cat-ai-class",
+      "energy": 3,
+      "minutes": 40,
+      "stageId": "s-ai-course",
+      "block": "morning",
+      "quadrant": "q3",
+      "date": "2026-11-19"
+    },
+    {
+      "id": "seed-t36",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-11-29T08:00:00",
+      "doneAt": "2026-11-19T20:00:00",
+      "title": "精听德语 15 分钟",
+      "domainId": "de",
+      "categoryId": "cat-de-listen",
+      "energy": 2,
+      "minutes": 20,
+      "stageId": "s-de-a1",
+      "block": "noon",
+      "quadrant": "q3",
+      "date": "2026-11-19"
+    }
+  ],
+  "routines": [
+    {
+      "id": "r-nicos",
+      "title": "Nicos Weg A1（每天一课）",
+      "domainId": "de",
+      "energy": 2,
+      "minutes": 20,
+      "block": "any",
+      "quadrant": "q3",
+      "every": "day",
+      "times": 1,
+      "note": "每天学一课，按顺序走"
+    },
+    {
+      "id": "r-anki",
+      "title": "Anki 句子卡（新卡 10 张）",
+      "domainId": "de",
+      "energy": 2,
+      "minutes": 15,
+      "block": "any",
+      "quadrant": "q3",
+      "every": "day",
+      "times": 1,
+      "note": "先学完单词：5 句 + 新卡 10 张"
+    },
+    {
+      "id": "r-shadow",
+      "title": "影子跟读 / 朗读",
+      "domainId": "de",
+      "energy": 2,
+      "minutes": 10,
+      "block": "any",
+      "quadrant": "q3",
+      "every": "day",
+      "times": 1,
+      "note": "5–10 分钟，跟读 2–3 遍"
+    },
+    {
+      "id": "r-words",
+      "title": "背单词",
+      "domainId": "de",
+      "energy": 2,
+      "minutes": 20,
+      "block": "any",
+      "quadrant": "q3",
+      "every": "day",
+      "times": 1,
+      "note": "看 → 读出声 → 遮住 → 默写 → 放进一个短句"
+    },
+    {
+      "id": "r-sentences",
+      "title": "收集句子",
+      "domainId": "de",
+      "energy": 1,
+      "minutes": 10,
+      "block": "any",
+      "quadrant": "q4",
+      "every": "day",
+      "times": 1,
+      "note": "从新单词的「单词课本」栏选"
+    },
+    {
+      "id": "r-listen",
+      "title": "精听 15 分钟",
+      "domainId": "de",
+      "energy": 3,
+      "minutes": 15,
+      "block": "evening",
+      "quadrant": "q3",
+      "every": "week",
+      "times": 3,
+      "note": "盲听 → 看文本标生词 → 跟读"
+    },
+    {
+      "id": "r-read",
+      "title": "读 A1 短文 10 分钟",
+      "domainId": "de",
+      "energy": 3,
+      "minutes": 10,
+      "block": "any",
+      "quadrant": "q3",
+      "every": "week",
+      "times": 3,
+      "note": "先浏览猜大意，再逐句读、圈动词和名词"
+    },
+    {
+      "id": "r-record",
+      "title": "读句子录音 + 纠正",
+      "domainId": "de",
+      "energy": 3,
+      "minutes": 5,
+      "block": "any",
+      "quadrant": "q3",
+      "every": "week",
+      "times": 3,
+      "note": "录下来对比，重点纠发音和语调"
+    }
+  ],
+  "routineLogs": {
+    "2026-11-17": {
+      "r-anki": 1,
+      "r-shadow": 1,
+      "r-sentences": 1
+    },
+    "W2026-11-16": {
+      "r-read": 3,
+      "r-listen": 3,
+      "r-record": 3
+    },
+    "2026-11-18": {
+      "r-nicos": 1,
+      "r-shadow": 1,
+      "r-words": 1
+    },
+    "2026-11-19": {
+      "r-nicos": 1,
+      "r-anki": 1,
+      "r-words": 1,
+      "r-sentences": 1
+    },
+    "2026-11-20": {
+      "r-anki": 1,
+      "r-shadow": 1,
+      "r-sentences": 1
+    },
+    "2026-11-21": {
+      "r-nicos": 1,
+      "r-shadow": 1,
+      "r-words": 1
+    },
+    "2026-11-22": {
+      "r-nicos": 1,
+      "r-anki": 1,
+      "r-words": 1,
+      "r-sentences": 1
+    },
+    "2026-11-23": {
+      "r-anki": 1,
+      "r-shadow": 1,
+      "r-sentences": 1
+    },
+    "W2026-11-23": {
+      "r-read": 3,
+      "r-listen": 3,
+      "r-record": 3
+    },
+    "2026-11-24": {
+      "r-nicos": 1,
+      "r-shadow": 1,
+      "r-words": 1
+    },
+    "2026-11-25": {
+      "r-nicos": 1,
+      "r-anki": 1,
+      "r-words": 1,
+      "r-sentences": 1
+    },
+    "2026-11-26": {
+      "r-anki": 1,
+      "r-shadow": 1,
+      "r-sentences": 1
+    },
+    "2026-11-27": {
+      "r-nicos": 1,
+      "r-shadow": 1,
+      "r-words": 1
+    },
+    "2026-11-28": {
+      "r-nicos": 1,
+      "r-anki": 1,
+      "r-words": 1,
+      "r-sentences": 1
+    }
+  },
+  "habitLogs": {
+    "2026-11-28": {
+      "h1": "missed",
+      "h2": "done",
+      "h3": "done",
+      "h4": "missed",
+      "h5": "done",
+      "h6": "done"
+    },
+    "2026-11-27": {
+      "h1": "done",
+      "h2": "missed",
+      "h3": "done",
+      "h4": "done",
+      "h5": "missed",
+      "h6": "done"
+    },
+    "2026-11-26": {
+      "h1": "done",
+      "h2": "done",
+      "h3": "missed",
+      "h4": "done",
+      "h5": "done",
+      "h6": "missed"
+    },
+    "2026-11-25": {
+      "h1": "pending",
+      "h2": "done",
+      "h3": "done",
+      "h4": "missed",
+      "h5": "done",
+      "h6": "missed"
+    },
+    "2026-11-24": {
+      "h1": "done",
+      "h2": "pending",
+      "h3": "done",
+      "h4": "done",
+      "h5": "missed",
+      "h6": "missed"
+    },
+    "2026-11-23": {
+      "h1": "done",
+      "h2": "done",
+      "h3": "pending",
+      "h4": "done",
+      "h5": "done",
+      "h6": "missed"
+    },
+    "2026-11-22": {
+      "h1": "done",
+      "h2": "done",
+      "h3": "done",
+      "h4": "pending",
+      "h5": "done",
+      "h6": "missed"
+    },
+    "2026-11-21": {
+      "h1": "missed",
+      "h2": "done",
+      "h3": "done",
+      "h4": "done",
+      "h5": "pending",
+      "h6": "missed"
+    },
+    "2026-11-20": {
+      "h1": "done",
+      "h2": "missed",
+      "h3": "done",
+      "h4": "done",
+      "h5": "done",
+      "h6": "missed"
+    },
+    "2026-11-19": {
+      "h1": "done",
+      "h2": "done",
+      "h3": "missed",
+      "h4": "done",
+      "h5": "done",
+      "h6": "missed"
+    },
+    "2026-11-18": {
+      "h1": "missed",
+      "h2": "done",
+      "h3": "done",
+      "h4": "missed",
+      "h5": "done",
+      "h6": "done"
+    },
+    "2026-11-17": {
+      "h1": "done",
+      "h2": "missed",
+      "h3": "done",
+      "h4": "done",
+      "h5": "missed",
+      "h6": "done"
+    }
+  },
+  "meta": {
+    "createdAt": "2026-11-28T16:46:22.338Z",
+    "demo": true,
+    "demoDate": "2026-11-29"
+  }
+}
