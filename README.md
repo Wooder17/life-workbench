@@ -41,7 +41,7 @@ persist to `data/workbench.json` instead of browser `localStorage`.
 Requires **Node.js 18+**. No build step and no npm dependencies.
 
 ```bash
-git clone https://github.com/<your-username>/life-workbench.git
+git clone https://github.com/Wooder17/life-workbench.git
 cd life-workbench
 npm start
 # open http://127.0.0.1:47821
